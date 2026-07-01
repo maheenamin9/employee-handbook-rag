@@ -1,0 +1,6 @@
+# Ignore employee handbook PDF
+server/src/data/handbook.pdf
+
+# Ignore environment files
+server/.env
+.env
